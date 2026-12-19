@@ -35,7 +35,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset('images/hero/hero.webp')}" alt="于佳宜抱着新课本站在青禾初级中学的春天里，传达室的窗台上摊着一摞信，二月的阳光落在桃花苞上" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="九月的青禾初级中学三楼走廊，扎马尾的于佳宜抱着新课本站在栏杆边往下看，晨光从走廊尽头照进来，楼下操场的白线刚刚画好" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} ${site.hero.stickerTop}</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('clover')} ${site.hero.stickerBottom}</span>
       </div>
@@ -92,30 +92,30 @@ const newFriendFeature = () => {
     <section class="section intro intro--reverse" id="baby">
       <div class="section-heading">
         <p class="eyebrow"><span class="eyebrow__line"></span>家里的小豆子</p>
-        <h2>那个在纸上画太阳的小家伙，叫于清华</h2>
-        <p>他从三岁七个月长到四岁：会对着元宵的兔子灯问“它，也，过年吗”，会在春分把蛋糕切成一样大的两半，会在端午包出三个躺着的粽子。他的问题，姐姐一条一条都记在本子上。</p>
+        <h2>那个把月亮咬出缺口的小家伙，叫于清华</h2>
+        <p>他从四岁长到四岁半：中秋把月饼咬出一个缺口，举起来说“月亮也缺了”；秋分立蛋扶了九次；小雪问“雪是不是月亮磨的面”。他的问题，姐姐一条一条都记在本子上。</p>
       </div>
       <div class="intro__grid">
         <figure class="intro__portrait">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的浅色地垫上，四岁的男孩趴在纸上画太阳，脚边摊着第五册问题本和几张画满圆圈的纸" width="1024" height="768" loading="lazy" />
-          <figcaption>地垫 · 于清华“盖章”的地方</figcaption>
+          <img src="${asset('images/scenes/baby-question-book.webp')}" alt="客厅的地垫上，四岁半的小男孩盘腿坐着，面前摊着问题本第六册和一盒蜡笔，纸上画着一个咬缺的月亮和一盏小灯笼" width="1024" height="768" loading="lazy" />
+          <figcaption>问题本第六册 · 于清华写写画画的地方</figcaption>
         </figure>
         <div class="intro__copy">
-          <span class="tag" style="--tag-color:#B56C67;--tag-soft:#FAE8E5">弟弟 · 快四岁</span>
-          <h3>问题本的第五册</h3>
-          <p>灯也要过年吗？白天为什么不肯上床睡觉？他一天要问四十个问题。元宵节看完灯回来，他把窗台上的灯笼画进本子，旁边写了一个歪歪的“灯”字。姐姐把这句话，也记进了问题本。</p>
+          <span class="tag" style="--tag-color:#B56C67;--tag-soft:#FAE8E5">弟弟 · 4 岁半</span>
+          <h3>问题本的第六册</h3>
+          <p>为什么月亮跟着车走？月亮吃不吃月饼？雪是不是月亮磨的面？他一天要问四十个问题。中秋他把月饼咬出一个缺口，举起来说“月亮也缺了”。姐姐上的物理课，他也学着做“实验”。姐姐把这些话，也记进了问题本。</p>
           <blockquote class="intro__quote">
             ${icon('quote')}
-            <p>“灯，也，过年吗？”</p>
+            <p>“月亮，也，缺，了。”</p>
           </blockquote>
           <ul class="trait-list" aria-label="于清华的关键词">
-            <li>一天四十个问题</li><li>会碰立夏蛋</li><li>会包漏粽子</li><li>会把蛋糕切两半</li><li>全家的计时器</li>
+            <li>一天四十个问题</li><li>会扶秋分蛋</li><li>会给姐姐画计划表</li><li>会问“雪是不是月亮磨的面”</li><li>全家的计时器</li>
           </ul>
           <div class="intro__facts">
-            <div><span>擅长</span><p>把“为什么”问成“给谁”：灯给夜、蛋给手、粽子给游泳；问题本一册不够，写到了第五册。</p></div>
-            <div><span>还在练习</span><p>把话说完整、把粽子包严实，以及接受“白天再长，也要睡觉”这件事。</p></div>
+            <div><span>擅长</span><p>把“为什么”问成“它怎么想”：月亮吃不吃月饼、雪是不是月亮磨的面；问题本一册不够，写到了第六册。</p></div>
+            <div><span>还在练习</span><p>把话说完整、把蛋立稳，以及接受“白天再长，也要睡觉”这件事。</p></div>
           </div>
-          <a class="text-link" href="#/stories/1">读《元宵》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/3">读《月亮》 ${icon('arrowRight')}</a>
         </div>
       </div>
     </section>
@@ -160,7 +160,7 @@ const storyEntrance = () => `
       <div>
         <p class="eyebrow"><span class="eyebrow__line"></span>${site.storyCount} 篇小日记</p>
         <h2>整个学期，一眼看见</h2>
-        <p>从元宵节的灯笼，到七月的合欢花。每一个小格子，都是一天。</p>
+        <p>从开学的三楼，到寒假前的年货大集。每一个小格子，都是一天。</p>
       </div>
       <a class="text-link" href="#/stories">进入全部故事 ${icon('arrowRight')}</a>
     </div>
@@ -180,7 +180,7 @@ const storyEntrance = () => `
     <div class="latest-stories">
       <div class="latest-stories__head">
         <h3>最近的三篇</h3>
-        <span>夏至、期末考和暑假，都在学期的尾巴上</span>
+        <span>休业式、寒假和年货大集，都在学期的尾巴上</span>
       </div>
       <div class="story-grid story-grid--three">
         ${stories.slice(-3).map((story) => storyCard(story)).join('')}
@@ -193,7 +193,7 @@ const chapterNav = () => `
   <section class="section chapters-preview" id="chapters">
     <div class="section-heading">
       <p class="eyebrow"><span class="eyebrow__line"></span>五个章节</p>
-      <h2>初一下学期，分成五段小路</h2>
+      <h2>初二上学期，分成五段小路</h2>
       <p>每一段都有自己的天气、问题和长大一点点的地方。</p>
     </div>
     <div class="chapter-grid">
@@ -258,8 +258,8 @@ const timeline = () => `
   <section class="section timeline-section">
     <div class="section-heading">
       <p class="eyebrow"><span class="eyebrow__line"></span>成长时间线</p>
-      <h2>从元宵的一盏灯，到暑假的一场告别</h2>
-      <p>半年不长，但足够把一个春天过完：从报到日的新书皮，到休业式的成绩单；从几何课上的平行线，到合欢树下的站台。</p>
+      <h2>从三楼的一间教室，到寒假的一袋年货</h2>
+      <p>半年不长，但足够把一学期站完：从开学第一天的三楼，到休业式黑板上那句“归你们自己管”；从吴老师帆布包里的筷子，到年货大集上那颗揣了一路的大红糖。</p>
     </div>
     <ol class="timeline">
       ${chapters
@@ -286,29 +286,29 @@ const twoWorlds = () => `
     <div class="section-heading">
       <p class="eyebrow"><span class="eyebrow__line"></span>两个小世界</p>
       <h2>家里和学校，各有一半的故事</h2>
-      <p>家里是画太阳盖章的小家伙和第五册问题本；学校里是一棵刚栽的小树和一封比人先到的信。</p>
+      <p>家里是问题本第六册的弟弟和腊月里进城的奶奶；学校里是吴老师的旧帆布包和三楼那间刻着字的教室。</p>
     </div>
     <div class="world-grid">
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，四岁的男孩举起画着灯笼的纸，姐姐蹲下来和他平视，手里拿着问题本" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/baby-question-book.webp')}" alt="客厅的地垫上，四岁半的男孩举着咬缺的月饼，姐姐蹲下来和他平视，手里拿着问题本第六册" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>
-          <h3>一本问题本，快四岁的哲学家</h3>
-          <p>问题从“是什么”长成了“它怎么想”：灯也要过年吗？粽子想游泳吗？问题本写到第五册，姐姐一条一条替他记。</p>
-          <a class="text-link" href="#/stories/26">读《端午》 ${icon('arrowRight')}</a>
+          <h3>一本问题本，四岁半的哲学家</h3>
+          <p>问题从“是什么”长成了“它怎么想”：月亮吃不吃月饼？雪是不是月亮磨的面？问题本写到第六册，姐姐一条一条替他记。</p>
+          <a class="text-link" href="#/stories/3">读《月亮》 ${icon('arrowRight')}</a>
         </div>
       </article>
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/letter-window.webp')}" alt="传达室的窗台上，一摞信里露出贴着燕子邮票的那一封，二月的阳光斜照，窗玻璃外有料峭的春寒" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/physics-first.webp')}" alt="九月的物理课堂上，吴老师举着玻璃杯和一根筷子，讲台下的初二学生仰头看着，黑板上一行大大的问号" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#5F7A57;--tag-soft:#EDF2E8">在学校</span>
-          <h3>一封信，一个开学第一天的传奇</h3>
-          <p>除夕投进邮筒的信，在铁房子里过了个寒假，真的赶在开学第一天到了。何棠当场没拆，放学到楼梯间才看完——这是五班春季学期的第一个传奇。</p>
-          <a class="text-link" href="#/stories/2">读《见字如面》 ${icon('arrowRight')}</a>
+          <h3>旧帆布包，第一个为什么</h3>
+          <p>九月，初二（5）班搬进三楼，吴老师提着一个旧帆布包走进物理课。筷子插进水里像断了，吸管一吸水面就上来——他先问为什么，再算是什么。</p>
+          <a class="text-link" href="#/stories/2">读《第一个为什么》 ${icon('arrowRight')}</a>
         </div>
       </article>
     </div>
@@ -320,19 +320,19 @@ const philosophy = () => `
     <div class="philosophy__intro">
       <p class="eyebrow"><span class="eyebrow__line"></span>创作手记</p>
       <h2>我们想写的，不是“完美小孩”</h2>
-      <p>佳宜会在报到日蹲在地上包书皮，会在春分那天量自己的影子，会在食堂二楼对着老队员的肩膀喊一声“哎”。初一下学期的她学会了第二件事：挂念不用还，它自己会长。故事不急着讲道理，只把一天认真记录下来。</p>
+      <p>佳宜会在三楼教室门口认下自己的桌角，会在物理课上把弟弟的耳朵问成第一个问题，会在冬至正午蹲在操场上量影子。初二上学期的她学会了第三件事：自己站稳。故事不急着讲道理，只把一天认真记录下来。</p>
       <a class="text-link" href="#/about">读完整的创作手记 ${icon('arrowRight')}</a>
     </div>
     <div class="principles">
       <article class="principle-card">
         <span class="principle-card__icon">${icon('clover')}</span>
         <h3>原创的人物与世界</h3>
-        <p>青禾初级中学、初一（5）班、分班表和五个散在隔壁班的老队员，都是为这个系列独立创作的角色与场景。不复制、不仿写任何已有儿童文学的人物关系、语言和插画。</p>
+        <p>青禾初级中学、初二（5）班、吴老师的旧帆布包和五个散在隔壁班的老队员，都是为这个系列独立创作的角色与场景。不复制、不仿写任何已有儿童文学的人物关系、语言和插画。</p>
       </article>
       <article class="principle-card">
         <span class="principle-card__icon">${icon('leaf')}</span>
         <h3>从真实的小事出发</h3>
-        <p>一张被风吹起的数学卷、一声食堂二楼的“哎”、一场跑到最后一圈才敢掉的眼泪。成长很少发生在惊天动地的大事里，更多时候，它藏在你被迫松手、又自己走回去的那一步里。</p>
+        <p>一张抄来的物理作业、一道被批“像借来的腿”的答案、一场输了却自己站住的八百米。成长很少发生在惊天动地的大事里，更多时候，它藏在你伸手抄近路、又自己把题重做的那一步里。</p>
       </article>
       <article class="principle-card">
         <span class="principle-card__icon">${icon('book')}</span>
@@ -343,7 +343,7 @@ const philosophy = () => `
     <div class="series-strip">
       <div class="series-strip__text">
         <strong>${site.seriesNote}</strong>
-        <p>初中的第二册从这里接着长：第一册学会了分开，这一册学会挂着念接着走。后面还有四个学期在排队。</p>
+        <p>初中的第三册从这里接着站：第一册学会分开，第二册学会一起走，这一册学会自己站稳。后面还有三个学期在排队。</p>
       </div>
       <div class="series-strip__pills">
         ${seriesPlan

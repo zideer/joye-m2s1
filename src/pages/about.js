@@ -14,7 +14,7 @@ const principles = [
   {
     icon: 'leaf',
     title: '成长藏在很小的事情里',
-    text: '一张被风吹起的分班榜、一声食堂二楼的“哎”、一场跑到最后一圈才敢掉的眼泪。故事不追求惊天动地的转折，而是把一天认真看完：一个小孩是怎么从“我不懂”走到“我先问一问”，再走到“我敢一个人往前走”的。'
+    text: '一道抄来的物理答案、一句“先问为什么”、一场冲过终点没扶膝盖的八百米。故事不追求惊天动地的转折，而是把一天认真看完：一个小孩是怎么从“我不懂”走到“我先问一问”，再走到“我敢自己站稳”的。'
   },
   {
     icon: 'heart',
@@ -60,7 +60,7 @@ const faqs = site.faqs;
 
 export const aboutPage = {
   title: '关于这个系列',
-  description: '《佳宜时光》的创作手记：世界观、创作原则、M1-S2 目录、初中六学期计划，以及这个纯静态网站的制作方式。',
+  description: '《佳宜时光》的创作手记：世界观、创作原则、M2-S1 目录、初中六学期计划，以及这个纯静态网站的制作方式。',
   render: () => `
     <div class="page page--about">
       <section class="about-hero">
@@ -68,7 +68,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个普通女孩，<br />不普通的成长。</h1>
-            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册接着上册长：十三岁的于佳宜迎来初一下学期的 ${site.storyCount} 篇新日记。元宵节报到，开学第一天，一封贴着燕子邮票的信落在传达室——去年除夕投进邮筒的那封信，真的比人先到。往后的春天一节一节地来：雨水、春分、清明、谷雨、立夏、小满、芒种、夏至；期中考、读书节、母亲节、最后一个儿童节，一直到期末、休业式和暑假。这个学期，她要学会的第二件事是：挂念不用还，它自己会长。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册接着上册长：十三岁的于佳宜迎来初二上学期的 ${site.storyCount} 篇新日记。九月开学，初二（5）班搬进三楼——教室是初三毕业班腾出来的，桌角还留着上一届刻的小字。物理第一课，吴老师的旧帆布包里装着筷子和吸管，他不翻课本，只说“先问为什么，再算是什么”。往后的日子一节一节地来：中秋、寒露、重阳、最后一届运动会、霜降、立冬、小雪、大雪、英语节、冬至、小寒；期中、家长会、期末、奶奶进城、寒假和年货大集。这个学期，她要学会的第三件事是：自己站稳。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} ${site.semesterCode} · ${site.storyCount} 篇</span>
               <span>${icon('user')} ${site.ageRange}</span>
@@ -76,7 +76,7 @@ export const aboutPage = {
             </div>
           </div>
           <figure class="about-hero__image">
-            <img src="${asset('images/scenes/clover-still-life.webp')}" alt="木桌上摊开的日记本、四叶草、铅笔和一杯热牛奶" width="1024" height="768" fetchpriority="high" />
+            <img src="${asset('images/scenes/third-floor.webp')}" alt="九月青禾初级中学三楼东头的教室，窗边一张桌子的桌角留着上一届刻的小字，黑板左上角写着四个粉笔字：自己站稳" width="1024" height="768" fetchpriority="high" />
             <figcaption>${icon('sun')} 一本日记，一支铅笔，一整个学期。</figcaption>
           </figure>
         </div>
@@ -92,17 +92,17 @@ export const aboutPage = {
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('home')}</span>
               <h3>${site.school}</h3>
-              <p>一所普通的城市初级中学：三栋楼，一个操场，一条种满法桐的路。新学期从“灯火与信”开始：元宵灯会的兔子灯、传达室窗台上那封燕子邮票的信、几何课上画下的第一条平行线。春天来了，操场边栽下一棵小树，图书馆的借书卡上留下新的名字——校园还是那个校园，只是每个角落都又长高了一点点。</p>
+              <p>一所普通的城市初级中学：三栋楼，一个操场，一条种满法桐的路。新学期从“三楼与第一个为什么”开始：初三毕业班腾出来的教室、桌角上上一届刻的小字、吴老师帆布包里的筷子和吸管。这个学期，物理课上的问题一个一个冒出来：寒露的露珠、小雪的雪粒子、大雾里的水滴、冬至操场上的影子。</p>
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
               <h3>${site.semester}</h3>
-              <p>故事从二月十四日的元宵报到开始，到七月的暑假结束。春天开学，夏天散学，一个学期跟着节气走：雨水、惊蛰、春分、清明、谷雨、立夏、小满、芒种、夏至，每个日子都按真实日期排进日记。这一册的天气特别多：雨、风、很长的白天。</p>
+              <p>故事从九月一日的三楼报到开始，到腊月的年货大集结束。秋末冬初，一个学期跟着节气和日子走：白露、秋分、寒露、霜降、立冬、小雪、大雪、冬至、小寒、大寒，每个日子都按真实日期排进日记。这一册的天气特别多：露、霜、雾、雪、冰花。</p>
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clover')}</span>
-              <h3>新同桌、老队长与初一（5）班</h3>
-              <p>四叶草小队没有散，只是换了坐法：恒之在一班，子默在二班，程野在四班，佳宜在五班，清和在六班，依菡在八班。第二学期，新朋友变成了老朋友：何棠的英语在往上爬，秦朗的八百米过了及格线，罗一鸣的历史评书越讲越稳，江小鸥在小满那天说“小满未满，刚好有奔头”。这一册的功课不是认识人，是陪人——陪跑、陪唱、陪着等一个春天。</p>
+              <h3>初二（5）班，隔壁班的老队员</h3>
+              <p>四叶草小队还是散在六个班：恒之在一班，子默在二班，程野在四班，佳宜在五班，清和在六班，依菡在八班。这一学期，大家各自站稳：恒之把六个人的假期排成表，依菡把老槐树画进速写本，子默在最后一棒把何棠逼到差半步，程野守着住校生的窗台，清和把掉了页的书一本本修好。这一册的功课不是认识人，是站稳——晃了，能站回来。</p>
             </article>
           </div>
           <blockquote class="about-quote">
@@ -115,7 +115,7 @@ export const aboutPage = {
           <div class="about-section__head">
             <p class="eyebrow"><span class="eyebrow__line"></span>故事发生的地方</p>
             <h2>把镜头放在小事旁边</h2>
-            <p>学校门口的传达室、五楼走廊尽头的新教室、食堂二楼靠窗的第四张桌子、操场上画着白线的八百米起点、开着粉色绒花的合欢树。这些地方很普通，但一个孩子的一天，大都发生在这里。</p>
+            <p>三楼东头那间腾出来的教室、操场上画着白线的八百米起点、食堂二楼靠窗的第四张桌子、冬至正午量影子的跑道、年货大集上摆满红对联的摊位。这些地方很普通，但一个孩子的一天，大都发生在这里。</p>
           </div>
           <div class="scene-gallery">
             ${sceneGallery
@@ -175,7 +175,7 @@ export const aboutPage = {
               )
               .join('')}
           </div>
-          <p class="series-plan__note">${icon('leaf')} 小学十二册（四百三十四篇）已经完结；初中的第二册长在第一册上——挂念不用还，它自己会长。</p>
+          <p class="series-plan__note">${icon('leaf')} 小学十二册（四百三十四篇）已经完结；初中的第三册长在第二册上——从第一个为什么，到自己站稳。</p>
         </section>
 
         <section class="about-section" id="site">
